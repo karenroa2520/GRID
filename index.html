@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BELLLEZA INMEDIATA</title>
+    <link rel="stylesheet" href="estilos.css">
+    <link href="https://fonts.googleapis.com/css2?
+    family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head> 
+<body>
+
+    <!-- Header con navegacion -->
+
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>BELLLEZA INMEDIATA</h1>
+            </div>
+
+            <nav class="nav">
+                <ul>
+                    <li><a href="#home">Inicio</a>></li>
+                    <li><a href="#productos">Productos</a>></li>
+                    <li><a href="#nosotros">Nosotros</a>></li>
+                    <li><a href="#contacto">Contacto</a>></li>
+                    <li class="cart-icon" id="cartBtn">🛒<span id="cart-Count">0</span></li>
+                </ul>
+            </nav>
+        </div>
+        </header>
+
+        <!-- Seccion Hero -->
+         <section id="home" class="hero">
+            <div class="hero-content">
+                <h2>Descubre tu brillo natural</h2>
+                <p>Maquillaje de alta calidad, inspirado en la belleza autentica. Explora nuestra coleccion</p>
+                <button class="cta-btn" onclick="scrollToSection('productos')">Ver coleccion</button>
+            </div>
+         </section>
+
+         <!-- Seccion de productos -->
+          <section id="productos" class="productos">
+            <div class="container">
+                <h2>Nuestra Coleccion</h2>
+                <div class="productos-grid">
+                    <div class="producto-card" data-producto="Labial Mate Rosa">
+                        <img src="imagenes/1.jpg" alt="Labial mate rosa">
+                        <h3>Labial Mate Rosa</h3>
+                        <p class="precio">$25.000</p>
+                        <button class="add-to-cart" onclick="addToCart('Labial Mate Rosa', 25)">Añadir al Carrito</button>
+                    </div>
+                    <div class="producto-card" data-producto="Base de Maquillaje Iluminadora">
+                        <img src="imagenes/2.jpg" alt="Base de Maquillaje">
+                        <h3>Base de Maquillaje iluminadora</h3>
+                        <p class="precio">$35.000</p>
+                        <button class="add-to-cart" onclick="addToCart('Base de Maquillaje Iluminadora', 35)">Añadir al carrito</button>
+                    </div>
+
+                    <div class="producto-card" data-producto="Paleta de Sombras Neutras">
+                        <img src="imagenes/3.jpg" alt="Paleta de sombras">
+                        <h3>Paleta de Sombras Neutras</h3>
+                        <p class="precio">$45.000</p>
+                        <button class="add-to-cart" onclick="addToCart('Paleta de Sombras Neutras', 45)">Añadir al carrito</button>
+                    </div>
+
+                    <div class="producto-card" data-producto="Mascara de Pestañas Voluminizadora">
+                        <img src="imagenes/4.jpg" alt="Mascara de pestañas">
+                        <h3>Mascara de Pastañas Voluminizadora</h3>
+                        <p class="precio">$20.000</p>
+                        <button class="add-to-cart" onclick="addToCart('Mascara de Pestañas Voluminizadora', 20)">Añadir al Carrito</button>
+                    </div>
+                </div>
+            </div>
+          </section>
+
+          <!-- Seccion Nosotros (poquito)-->
+           <section id="nosotros" class="nosotros">
+            <div class="container">
+                <h2>Sobre GlowBeauty</h2>
+                <p>Somos una marca apasionada por el maquillaje que realza tu esencia. Todo hecho con amor y calidad premium.</p>
+            </div>
+           </section>
+
+
+           <!-- Footer -->
+            <footer id="contacto" class="footer">
+                <div class="container">
+                    <p>$copy; 2025 BELLLEZA INMEDIATA. Todos los derechos reservados. | Contacto: Belleza_inmediata2025@gmail.com</p>
+                </div>
+            </footer>
+
+
+            <!-- Carrito Modal simple -->
+             <div class="cartModal" class="cart-modal">
+                <div class="cart-modal-content">
+                    <span class="close" onclick="closeCart()">$times;</span>
+                    <h3>Tu carrito</h3>
+                    <ul id="cartltems"></ul>
+                    <p>Total: $<span id="cartTotal">0</span></p>
+                    <button onclick="checkout()">Proceder al Pago</button>
+                </div>
+             </div>
+
+             <script src="practica.js"></script>
+    
+</body>
+</html>
